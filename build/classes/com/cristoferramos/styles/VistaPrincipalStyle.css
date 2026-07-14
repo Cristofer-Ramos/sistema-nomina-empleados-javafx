@@ -1,0 +1,41 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 10/07/2026, 20:44:14
+    Author     : Christopher Del Cid
+*/
+.root{
+    -fx-background-color:#0f172a;
+}
+
+/* TabPane */
+
+.tab-pane{
+    -fx-background-color:#0f172a;
+
+}
+
+.tab-pane .tab-header-area{
+    -fx-background-color:#1e293b;
+
+}
+
+.tab{
+    -fx-background-color:#334155;
+    -fx-background-radius:8 8 0 0;
+
+}
+
+.tab:selected{
+    -fx-background-color:#2563eb;
+
+}
+
+.tab .tab-label{
+    -fx-text-fill:white;
+    -fx-font-size:13px;
+    -fx-font-weight:bold;
+
+}
